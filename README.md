@@ -116,4 +116,6 @@ This version of the simulator has been developed to support the paper
 
 > **SANDRAN: A Modular System-Level Simulator for Real-Time Evaluation of 6G Radio Access Networks**
 
-currently submitted for publication to the **29th IEEE/ACM International Symposium on Distributed Simulation and Real Time Applications (DS-RT 2026)**.
+Accepted for publication to the **29th IEEE/ACM International Symposium on Distributed Simulation and Real Time Applications (DS-RT 2026)**.
+
+This project is licensed under the MIT License - see the [MIT](https://choosealicense.com/licenses/mit/) file for details.
